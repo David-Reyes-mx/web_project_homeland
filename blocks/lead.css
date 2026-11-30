@@ -2,36 +2,32 @@
   display: flex;
   flex-direction: column;
   align-items: center;
+  width: 100%;
   margin-top: 91.06px;
-  height: 983px;
-  font-family: Inter, sans-serif;
-  color: #fff;
 }
 
 .lead__title {
-  width: 720px;
-  height: 200px;
+  width: 73.17%;
+  max-width: 720px;
+  margin: 0;
   font-weight: 900;
   font-size: 96px;
-  line-height: 100px;
-  letter-spacing: 0%;
+  line-height: 1.04;
   text-align: center;
-  margin: 0;
 }
 
 .lead__subtitle {
-  width: 720px;
-  height: 71px;
+  width: 73.17%;
+  max-width: 720px;
+  margin: 32px 0 64px;
   font-weight: 400;
   font-size: 30px;
-  line-height: 36px;
-  letter-spacing: 0%;
+  line-height: 1.2;
   text-align: center;
-  margin-top: 32px;
-  margin-bottom: 64px;
 }
 
 .lead__image {
-  width: 984px;
-  height: 615px;
+  width: 100%;
+  max-width: 984px;
+  height: auto;
 }

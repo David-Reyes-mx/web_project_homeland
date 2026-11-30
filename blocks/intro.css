@@ -1,48 +1,38 @@
 .intro {
+  width: 84.35%;
+  max-width: 830px;
   margin-top: 92px;
-  width: 830px;
-  height: 607px;
-  font-family: Inter, sans-serif;
-  color: #fff;
 }
 
 .intro__title {
-  width: 830px;
-  height: 173.92px;
+  width: 100%;
   margin: 0;
   font-weight: 900;
   font-size: 50px;
-  line-height: 58px;
-  letter-spacing: 0%;
+  line-height: 1.16;
 }
 
 .intro__citation {
-  width: 738px;
-  height: 135.66px;
-  margin: 39.98px 0 0 0;
+  width: 88.92%;
+  margin-top: 40px;
   font-weight: 400;
   font-size: 24px;
-  line-height: 34px;
-  letter-spacing: 0%;
+  line-height: 1.42;
 }
 
 .intro__author {
-  width: 732px;
-  height: 33.91px;
-  margin: 10px 0 31.99px 0;
+  width: 88.2%;
+  margin: 10px 0 32px;
   font-weight: 400;
   font-size: 24px;
-  line-height: 34px;
-  letter-spacing: 0%;
+  line-height: 1.42;
   text-align: right;
 }
 
 .intro__description {
+  width: 87%;
   margin: 0;
-  width: 722px;
-  height: 181.54px;
   font-weight: 400;
-  font-size: 17px;
-  line-height: 163%;
-  letter-spacing: 0%;
+  font-size: 16px;
+  line-height: 1.63;
 }

@@ -1,13 +1,15 @@
 .page {
-  min-width: 1280px;
-  margin: auto;
-  font-family: "Inter", Arial, sans-serif;
-  font-size: 16px;
-  line-height: 20px;
-  background: #2a2c2f;
   display: flex;
   flex-direction: column;
   align-items: center;
+  width: 100%;
+  min-width: 1280px;
+  margin: 0 auto;
+  background-color: #2a2c2f;
+  font-family: "Inter", Arial, sans-serif;
+  font-size: 16px;
+  line-height: 20px;
+  color: #fff;
 }
 
 * {
