@@ -40,16 +40,14 @@
   .lead__title {
     width: 100%;
     max-width: 530px;
-    font-weight: 900;
     font-size: 75px;
-    line-height: 79px;
+    line-height: 1.05;
   }
 
   .lead__subtitle {
     width: 100%;
     max-width: 720px;
     margin: 25px 0 30px;
-    font-weight: 400;
     font-size: 30px;
     line-height: 1.2;
     text-align: center;
@@ -58,4 +56,25 @@
 
 /* Móvil: 320px hasta 543px */
 @media screen and (max-width: 543px) {
+  .lead {
+    margin-top: 50px;
+  }
+
+  .lead__title {
+    width: 71.25%;
+    font-size: 40px;
+    line-height: 1.1;
+  }
+
+  .lead__subtitle {
+    width: 90%;
+    margin: 16px 0 40px;
+    font-size: 16px;
+    line-height: 1.25;
+  }
+
+  .lead__image {
+    width: 100%;
+    height: auto;
+  }
 }
