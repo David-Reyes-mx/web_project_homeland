@@ -5,7 +5,14 @@
 }
 
 /* Tablet: 544px hasta 1023px */
-@media screen and (max-width: 1023px) {
+@media screen and (min-width: 768px) and (max-width: 1280px) {
+  .content {
+    width: 100%;
+    align-items: center;
+  }
+}
+/* Móvil */
+@media screen and (min-width: 300px) and (max-width: 767px) {
   .content {
     width: 100%;
     align-items: center;
