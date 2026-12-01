@@ -16,3 +16,9 @@
   padding: 0;
   box-sizing: border-box;
 }
+
+/* Tablet: 544px hasta 1023px */
+
+/* Móvil: 320px hasta 543px */
+@media screen and (max-width: 543px) {
+}

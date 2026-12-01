@@ -8,7 +8,6 @@
 
 .lead__title {
   width: 73.17%;
-  max-width: 720px;
   margin: 0;
   font-weight: 900;
   font-size: 96px;
@@ -30,4 +29,33 @@
   width: 100%;
   max-width: 984px;
   height: auto;
+}
+
+/* Tablet: 544px hasta 1023px */
+@media screen and (max-width: 1023px) {
+  .lead {
+    margin-top: 90px;
+  }
+
+  .lead__title {
+    width: 100%;
+    max-width: 530px;
+    font-weight: 900;
+    font-size: 75px;
+    line-height: 79px;
+  }
+
+  .lead__subtitle {
+    width: 100%;
+    max-width: 720px;
+    margin: 25px 0 30px;
+    font-weight: 400;
+    font-size: 30px;
+    line-height: 1.2;
+    text-align: center;
+  }
+}
+
+/* Móvil: 320px hasta 543px */
+@media screen and (max-width: 543px) {
 }

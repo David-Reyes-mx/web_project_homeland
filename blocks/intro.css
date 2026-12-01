@@ -36,3 +36,44 @@
   font-size: 16px;
   line-height: 1.63;
 }
+
+/* Tablet: 544px hasta 1023px */
+@media screen and (max-width: 1023px) {
+  .intro {
+    width: 720px;
+    margin-top: 90px;
+  }
+
+  .intro__title {
+    width: 98.2%;
+    margin: 0;
+    font-weight: 900;
+    font-size: 45px;
+    line-height: 1.089;
+  }
+
+  .intro__citation {
+    width: 100%;
+    margin-top: 50px;
+  }
+
+  .intro__author {
+    width: 100%;
+    margin: 0 0 32px;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 1.42;
+    text-align: right;
+    position: relative;
+    bottom: 10px;
+  }
+
+  .intro__description {
+    width: 100%;
+    margin: 0;
+  }
+}
+
+/* Móvil: 320px hasta 543px */
+@media screen and (max-width: 543px) {
+}

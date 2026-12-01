@@ -1,3 +1,4 @@
+/* Estilos generales: 1024px en adelante */
 .header {
   display: flex;
   flex-direction: column;
@@ -5,4 +6,19 @@
   gap: 22px;
   width: 100%;
   margin-top: 34px;
+}
+
+/* Tablet: 544px hasta 1023px */
+@media screen and (max-width: 1023px) {
+  .header__logo {
+    height: 30.17px;
+  }
+  .header__logo-title {
+    height: 14.09px;
+    width: 33.18%;
+  }
+}
+
+/* Móvil: 320px hasta 543px */
+@media screen and (max-width: 543px) {
 }
