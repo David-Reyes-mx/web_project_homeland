@@ -11,7 +11,3 @@
     align-items: center;
   }
 }
-
-/* Móvil: 320px hasta 543px */
-@media screen and (max-width: 543px) {
-}

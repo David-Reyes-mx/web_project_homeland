@@ -21,4 +21,11 @@
 
 /* Móvil: 320px hasta 543px */
 @media screen and (max-width: 543px) {
+  .footer {
+    margin-top: 64px;
+  }
+
+  .footer__copyright {
+    line-height: 1;
+  }
 }
