@@ -18,6 +18,7 @@ Tipografía personalizada Inter.
 Organización modular de archivos CSS.
 
 Visualización del proyecto
+https://david-reyes-mx.github.io/web_project_homeland/
 
 Autor
 Luis David Reyes
