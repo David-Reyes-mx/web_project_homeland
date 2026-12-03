@@ -3,6 +3,7 @@
   flex-direction: column;
   align-items: center;
   width: 100%;
+  max-width: 1280px;
   margin: 0 auto;
   background-color: #2a2c2f;
   font-family: "Inter", Arial, sans-serif;
@@ -15,10 +16,5 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-}
-
-/* Tablet: 544px hasta 1023px */
-
-/* Móvil: 320px hasta 543px */
-@media screen and (max-width: 543px) {
+  background-color: #2a2c2f;
 }
